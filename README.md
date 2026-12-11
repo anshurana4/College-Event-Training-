@@ -22,6 +22,3 @@ git remote add origin https://github.com/<username>/college-event-portal.git
 git push -u origin main
 ```
 Create the empty repository on github.com first.
-## Deploy
-**GitHub Pages:** repo > Settings > Pages > Source: Deploy from a branch > main / root > Save. The site appears at `https://<username>.github.io/college-event-portal/`.
-**Netlify:** app.netlify.com > Add new site > Import from GitHub (or drag the folder into Netlify Drop). No build command needed.
